@@ -1,0 +1,7 @@
+// Cria UMA conexão com o Supabase, reaproveitada pelo app inteiro.
+import { createClient } from "@supabase/supabase-js";
+
+export const supabase = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+);
